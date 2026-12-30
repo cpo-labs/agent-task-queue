@@ -1,0 +1,5 @@
+node_modules/
+taskq-demo/
+.env
+.DS_Store
+*.log

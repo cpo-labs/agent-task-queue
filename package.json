@@ -1,0 +1,40 @@
+{
+  "name": "agent-task-queue",
+  "version": "0.1.0",
+  "description": "A queue of Markdown task files that Claude Code works through one at a time, with questions and a human review at the end.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "taskq": "bin/taskq.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "stub",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/taskq.js demo",
+    "demo:image": "node scripts/render-demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cpo-labs/agent-task-queue.git"
+  },
+  "keywords": [
+    "claude-code",
+    "agent",
+    "task-queue",
+    "markdown",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}

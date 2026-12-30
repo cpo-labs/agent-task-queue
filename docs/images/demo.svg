@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 742 1137" width="742" height="1137" role="img" aria-label="Terminal output of taskq demo">
+<rect width="100%" height="100%" rx="8" fill="#0d1117"/>
+<circle cx="20" cy="17" r="5" fill="#30363d"/><circle cx="37" cy="17" r="5" fill="#30363d"/><circle cx="54" cy="17" r="5" fill="#30363d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9" xml:space="preserve">
+<text x="20" y="48" textLength="148.2" font-weight="bold" fill="#f0f6fc">$ taskq init --stub</text>
+<text x="20" y="67" textLength="452.4">Created taskq.json and tasks/ (using the stub, not Claude)</text>
+<text x="20" y="105" textLength="663" font-weight="bold" fill="#f0f6fc">$ taskq add examples/editorconfig.md examples/date-format.md examples/contributing.md</text>
+<text x="20" y="124" textLength="257.4">Added tasks/queue/editorconfig.md</text>
+<text x="20" y="143" textLength="249.6">Added tasks/queue/date-format.md</text>
+<text x="20" y="162" textLength="257.4">Added tasks/queue/contributing.md</text>
+<text x="20" y="200" textLength="85.8" font-weight="bold" fill="#f0f6fc">$ taskq run</text>
+<text x="20" y="219" textLength="93.6">editorconfig</text><text x="137" y="219" textLength="39" fill="#79c0ff">start</text><text x="230.6" y="219" textLength="156">Add an .editorconfig</text>
+<text x="20" y="238" textLength="93.6">editorconfig</text><text x="137" y="238" textLength="31.2">tool</text><text x="230.6" y="238" textLength="148.2">Write .editorconfig</text>
+<text x="20" y="257" textLength="93.6">editorconfig</text><text x="137" y="257" textLength="46.8">verify</text><text x="230.6" y="257" textLength="15.6">ok</text><text x="293" y="257" textLength="280.8">grep -q '^root = true' .editorconfig</text>
+<text x="20" y="276" textLength="93.6">editorconfig</text><text x="137" y="276" textLength="46.8">verify</text><text x="230.6" y="276" textLength="15.6">ok</text><text x="293" y="276" textLength="405.6">grep -q '^insert_final_newline = true' .editorconfig</text>
+<text x="20" y="295" textLength="93.6">editorconfig</text><text x="137" y="295" textLength="39">check</text><text x="230.6" y="295" textLength="132.6">All criteria met.</text>
+<text x="20" y="314" textLength="93.6">editorconfig</text><text x="137" y="314" textLength="46.8" fill="#7ee787">review</text><text x="230.6" y="314" textLength="163.8">ready for your review</text>
+<text x="20" y="333" textLength="85.8">date-format</text><text x="137" y="333" textLength="39" fill="#79c0ff">start</text><text x="230.6" y="333" textLength="202.8">Write down one date format</text>
+<text x="20" y="352" textLength="85.8">date-format</text><text x="137" y="352" textLength="54.6" fill="#e3b341">waiting</text><text x="230.6" y="352" textLength="475.8">Which date format do the readers need? (ISO 8601 / day first)</text>
+<text x="20" y="371" textLength="93.6">contributing</text><text x="137" y="371" textLength="39" fill="#79c0ff">start</text><text x="230.6" y="371" textLength="179.4">Write a CONTRIBUTING.md</text>
+<text x="20" y="390" textLength="93.6">contributing</text><text x="137" y="390" textLength="31.2">tool</text><text x="230.6" y="390" textLength="163.8">Write CONTRIBUTING.md</text>
+<text x="20" y="409" textLength="93.6">contributing</text><text x="137" y="409" textLength="46.8">verify</text><text x="230.6" y="409" textLength="15.6">ok</text><text x="293" y="409" textLength="273">grep -q '^## Setup' CONTRIBUTING.md</text>
+<text x="20" y="428" textLength="93.6">contributing</text><text x="137" y="428" textLength="46.8">verify</text><text x="230.6" y="428" textLength="46.8">failed</text><text x="293" y="428" textLength="273">grep -q '^## Tests' CONTRIBUTING.md</text>
+<text x="20" y="447" textLength="93.6">contributing</text><text x="137" y="447" textLength="39">check</text><text x="230.6" y="447" textLength="491.4">Open: `grep -q '^## Tests' CONTRIBUTING.md` exited with code 1.</text>
+<text x="20" y="466" textLength="93.6">contributing</text><text x="137" y="466" textLength="46.8" fill="#79c0ff">resume</text><text x="230.6" y="466" textLength="179.4">Write a CONTRIBUTING.md</text>
+<text x="20" y="485" textLength="93.6">contributing</text><text x="137" y="485" textLength="31.2">tool</text><text x="230.6" y="485" textLength="163.8">Write CONTRIBUTING.md</text>
+<text x="20" y="504" textLength="93.6">contributing</text><text x="137" y="504" textLength="46.8">verify</text><text x="230.6" y="504" textLength="15.6">ok</text><text x="293" y="504" textLength="273">grep -q '^## Setup' CONTRIBUTING.md</text>
+<text x="20" y="523" textLength="93.6">contributing</text><text x="137" y="523" textLength="46.8">verify</text><text x="230.6" y="523" textLength="15.6">ok</text><text x="293" y="523" textLength="273">grep -q '^## Tests' CONTRIBUTING.md</text>
+<text x="20" y="542" textLength="93.6">contributing</text><text x="137" y="542" textLength="39">check</text><text x="230.6" y="542" textLength="132.6">All criteria met.</text>
+<text x="20" y="561" textLength="93.6">contributing</text><text x="137" y="561" textLength="46.8" fill="#7ee787">review</text><text x="230.6" y="561" textLength="163.8">ready for your review</text>
+<text x="20" y="599" textLength="405.6" font-weight="bold" fill="#f0f6fc">$ taskq answer date-format "ISO 8601, always in UTC"</text>
+<text x="20" y="618" textLength="382.2">date-format is back in the queue with your answer</text>
+<text x="20" y="656" textLength="85.8" font-weight="bold" fill="#f0f6fc">$ taskq run</text>
+<text x="20" y="675" textLength="85.8">date-format</text><text x="137" y="675" textLength="46.8" fill="#79c0ff">resume</text><text x="230.6" y="675" textLength="202.8">Write down one date format</text>
+<text x="20" y="694" textLength="85.8">date-format</text><text x="137" y="694" textLength="31.2">tool</text><text x="230.6" y="694" textLength="148.2">Write docs/dates.md</text>
+<text x="20" y="713" textLength="85.8">date-format</text><text x="137" y="713" textLength="46.8">verify</text><text x="230.6" y="713" textLength="15.6">ok</text><text x="293" y="713" textLength="163.8">test -s docs/dates.md</text>
+<text x="20" y="732" textLength="85.8">date-format</text><text x="137" y="732" textLength="39">check</text><text x="230.6" y="732" textLength="132.6">All criteria met.</text>
+<text x="20" y="751" textLength="85.8">date-format</text><text x="137" y="751" textLength="46.8" fill="#7ee787">review</text><text x="230.6" y="751" textLength="163.8">ready for your review</text>
+<text x="20" y="789" textLength="413.4" font-weight="bold" fill="#f0f6fc">$ taskq approve editorconfig contributing date-format</text>
+<text x="20" y="808" textLength="156">editorconfig is done</text>
+<text x="20" y="827" textLength="156">contributing is done</text>
+<text x="20" y="846" textLength="148.2">date-format is done</text>
+<text x="20" y="884" textLength="109.2" font-weight="bold" fill="#f0f6fc">$ taskq status</text>
+<text x="20" y="903" textLength="39" font-weight="bold" fill="#f0f6fc">queue</text><text x="90.2" y="903" textLength="7.8">0</text>
+<text x="20" y="922" textLength="54.6" font-weight="bold" fill="#f0f6fc">running</text><text x="90.2" y="922" textLength="7.8">0</text>
+<text x="20" y="941" textLength="54.6" font-weight="bold" fill="#f0f6fc">waiting</text><text x="90.2" y="941" textLength="7.8">0</text>
+<text x="20" y="960" textLength="46.8" font-weight="bold" fill="#f0f6fc">review</text><text x="90.2" y="960" textLength="7.8">0</text>
+<text x="20" y="979" textLength="31.2" font-weight="bold" fill="#f0f6fc">done</text><text x="90.2" y="979" textLength="7.8">3</text>
+<text x="35.6" y="998" textLength="93.6">editorconfig</text><text x="152.6" y="998" textLength="156">Add an .editorconfig</text>
+<text x="35.6" y="1017" textLength="85.8">date-format</text><text x="152.6" y="1017" textLength="202.8">Write down one date format</text>
+<text x="35.6" y="1036" textLength="93.6">contributing</text><text x="152.6" y="1036" textLength="179.4">Write a CONTRIBUTING.md</text>
+<text x="20" y="1055" textLength="46.8" font-weight="bold" fill="#f0f6fc">failed</text><text x="90.2" y="1055" textLength="7.8">0</text>
+<text x="20" y="1074" textLength="296.4" fill="#8b949e">spent $0.00 of $10.00 in the last 24 h</text>
+<text x="20" y="1112" textLength="600.6" fill="#8b949e">Everything is in taskq-demo/. Start with taskq-demo/tasks/done/date-format.md</text>
+</g>
+</svg>
